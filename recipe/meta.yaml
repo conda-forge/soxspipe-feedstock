@@ -1,5 +1,5 @@
 {% set name = "soxspipe" %}
-{% set version = "0.19.1" %}
+{% set version = "0.20.0" %}
 {% set python_min = "3.12" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/soxspipe-{{ version }}.tar.gz
-  sha256: 40dfaeb9ea92c3e1f12cddac35ae66e08051c6eb633b336e0b3a3d1e4e452e3e
+  sha256: 29f2e1bcc6dab29c63d89653ec44f4f8f116f58d8c96161ca6d4d5bad24d7d69
 
 build:
   entry_points:
